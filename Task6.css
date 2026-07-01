@@ -1,0 +1,88 @@
+/* Container Layout */
+.table-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #ffffff !important;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  font-family: Arial, sans-serif;
+}
+
+.table-header {
+  text-align: center;
+  color: #2c3e50 !important;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* Responsive Table Wrapper */
+.responsive-table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+/* Core Table Element Structuring */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+  background: #ffffff;
+}
+
+.user-table th {
+  background-color: #4a5568 !important;
+  color: #ffffff !important;           
+  padding: 14px 16px;
+  font-weight: bold;
+  border-bottom: 2px solid #2d3748;
+}
+
+.user-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0;   
+  color: #334155 !important;          
+}
+
+/* Zebra Striping for Row Contrast */
+.user-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Hover Rows */
+.user-table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+.bold-text {
+  font-weight: bold;
+  color: #0f172a !important;
+}
+
+.email-text {
+  color: #2563eb !important;
+}
+
+.website-text a {
+  color: #0d9488 !important;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.website-text a:hover {
+  text-decoration: underline;
+}
+
+/* --- API Status Styling --- */
+.api-status-container {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.loading-text {
+  font-size: 1.2rem;
+  color: #4a5568;
+}
